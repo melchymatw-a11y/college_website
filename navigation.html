@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>navbar</title>
+    <style>
+        .navbar{
+            background-color: darkslateblue;
+            padding: 15px 30px;
+            border-radius: 10px;
+            width: 100%;
+        }
+        .nav-container{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+        .logo {
+            font-size: 30px;
+            text-align: center;
+            font-family: "JetBrains Mono",serif;
+            background-color: slategray;
+            color: white;
+            font-weight: bold;
+            border-radius: 5px;
+            
+        }
+        .nav-menu{
+            background-color: darkslateblue;
+            padding: 20px 10px;
+            border-radius: 5px;
+            display: flex;
+            list-style: none;
+            gap: 50px;
+        }
+        .nav-link{
+            text-decoration: none;
+            color: white;
+        }
+        .nav-link:hover{
+            background-color: black;
+            color: rebeccapurple;
+            border-radius: 10px;
+              padding: 10px;
+        }
+        .signup-button{
+            background-color: slategray ;
+            margin-left: 20px;
+            color: white;
+            block-size: 30px;
+            padding: 5px 5px;
+            border-radius: 10px;
+            border: none;
+        }
+        .signup-button:hover{
+            background-color: black;
+            color: rebeccapurple;
+            padding: 10px;
+
+        }
+        .nav-item{
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .hero-image{
+            max-width: 1000px;
+            display: block;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+<nav class="navbar">
+<div class="nav-container">
+    <div class="logo">
+        VINX
+    </div>
+    <ul class="nav-menu">
+        <li class="nav-item"><a href="#" class="nav-link">HOME</a></li>
+        <li CLASS="nav-item"><a href="#about" class="nav-link">ABOUT</a> </li>
+        <li class="nav-item"><a href="#contact" class="nav-link">CONTACT</a></li>
+        <li class="nav-item"><a href="#gallery" class="nav-link">GALLERY</a> </li>
+    </ul>
+    <div class="button">
+        <button class="signup-button">Sign Up</button>
+    </div>
+    </div>
+</nav>
+<div class="hero-image">
+    <img src="../chord88/assets/images/elephants-427138_1280.jpg" alt="image">
+</div>
+</body>
+</html>

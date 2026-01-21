@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOZE</title>
+    <style>
+        .navbar{
+            background-color: darkslateblue;
+            padding: 15px 30px;
+            border-radius: 10px;
+            width: 95%;
+        }
+        .nav-container{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+        .logo {
+            font-size: 30px;
+            text-align: center;
+            font-family: "JetBrains Mono",serif;
+            background-color: slategray;
+            color: white;
+            font-weight: bold;
+            border-radius: 5px;
+
+        }
+        .nav-menu{
+            background-color: darkslateblue;
+            padding: 20px 10px;
+            border-radius: 5px;
+            display: flex;
+            list-style: none;
+            gap: 50px;
+        }
+        .nav-link{
+            text-decoration: none;
+            color: white;
+        }
+        .nav-link:hover{
+            background-color: black;
+            color: rebeccapurple;
+            border-radius: 10px;
+              padding: 10px;
+        }
+        .signup-button{
+            background-color: slategray ;
+            margin-left: 20px;
+            color: white;
+            block-size: 30px;
+            padding: 5px 5px;
+            border-radius: 10px;
+            border: none;
+        }
+        .signup-button:hover{
+            background-color: black;
+            color: rebeccapurple;
+            padding: 10px;
+
+        }
+        .nav-item{
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        main{
+           background-color: seagreen;
+            padding: 40px;
+            border-radius: 10px;
+            margin: auto;
+            max-width: 1000px;
+        }
+        h1{
+            font-size: 45px;
+            text-align: center;
+            color: darkslateblue;
+            border-bottom: 2px solid white;
+
+        }
+        .about2{
+            color: white;
+            font-size: 20px;
+            font-family: Arial, sans-serif;
+        }
+        h2{
+            border-bottom: 2px solid white;
+            font-size: 40px;
+            text-align: center;
+            color: darkslateblue;
+        }
+        .mission{
+            font-size: 20px;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+        .hero-image{
+            background-image: url("../chord88/assets/images/school-2795163_1280.jpg");
+             height: 400px;
+            border-radius: 10px;
+            background-size: cover;
+            background-position: center;
+        }
+        .hero-text{
+            font-size: 40px;
+            /*text-align: center;*/
+            color: white;
+            font-weight: bold;
+            position: relative;
+            top: 40%;
+            padding: 10px;
+
+        }
+        ul{
+            font-size: 20px;
+            color: white;
+        }
+         .frame{
+             margin-left: 200px;
+             border-radius: 20px;
+
+
+         }
+         .copyrights{
+             text-align: center;
+             font-size: 30px;
+             font-weight: bold;
+         }
+
+    </style>
+</head>
+<body>
+<nav class="navbar">
+<div class="nav-container">
+    <div class="logo">
+        VINX
+    </div>
+    <ul class="nav-menu">
+        <li class="nav-item"><a href="#" class="nav-link">HOME</a></li>
+        <li CLASS="nav-item"><a href="#about" class="nav-link">ABOUT</a> </li>
+        <li class="nav-item"><a href="#contact" class="nav-link">CONTACT</a></li>
+        <li class="nav-item"><a href="#gallery" class="nav-link">GALLERY</a> </li>
+    </ul>
+    <div class="button">
+        <button class="signup-button">Sign Up</button>
+    </div>
+    </div>
+</nav>
+<main>
+    <section class="about-us">
+        <h1>About Us</h1>
+        <p class="about2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab accusamus commodi debitis dicta ducimus earum id illum, labore laudantium, magnam minus natus necessitatibus numquam odio porro, qui quibusdam quidem quis quisquam recusandae reprehenderit soluta tenetur ut voluptate voluptatum. Similique, tenetur.</p>
+        <h2>Our Mission</h2>
+        <p class="mission">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusamus assumenda sed sit totam voluptatibus! Ad dolore eum laboriosam libero minima nesciunt ratione voluptate? Dolores laborum libero molestias quasi, quia quod rerum. Asperiores debitis et expedita itaque nulla obcaecati tempore veritatis!</p>
+    </section>
+    <section class="about">
+               <div class="hero-image">
+                   <div class="hero-text"> THE NAIROBI UNIVERSITY</div>
+               </div>
+    </section>
+    <section>
+        <h2>Our Core Values</h2>
+        <ul>
+            <li>Compassion</li>
+            <li>Excellence</li>
+            <li>Innovation</li>
+            <li>Integrity</li>
+        </ul>
+    </section>
+    <section class="frame">
+       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4882.521711606438!2d36.80354529416124!3d-1.2856876283439485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f172d8d7dba51%3A0x8fa77385b7de5b55!2sUniversity%20of%20Nairobi%20Hall%203!5e0!3m2!1ssw!2ske!4v1768907930925!5m2!1ssw!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+</main>
+<footer class="copyrights">
+    &copy  The Nairobi University. All rights reserved.
+</footer>
+</body>
+</html>

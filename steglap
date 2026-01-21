@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Gallery Page</title>
+    <style>
+        body{
+            background-color: #4d6813;
+            font-family: Arial, sans-serif;
+            padding: 40px;
+        }
+        h1{
+            color: black;
+            text-align: center;
+            font-size: 45px;
+        }
+        a{
+            margin: 15px 20px;
+            background-color: white;
+            color: #4d6813;
+            border-radius: 5px;
+        }
+        a: hover{
+                background-color: black;
+                colour: white;
+        }
+
+    </style>
+</head>
+<body>
+
+<h1>Kijabe Hospital</h1>
+<a href="">HOME</a>
+<a href="">ABOUT</a>
+<a href="">SERVICES</a>
+<a href="">CONTACT</a>
+<hr>
+<h2>Our Services</h2>
+<p>We offer wide variety of treatment and care services</p>
+</body>
+</html>
